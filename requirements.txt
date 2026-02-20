@@ -1,7 +1,5 @@
-streamlit==1.25.0
-openai==1.33.0
-faiss-cpu==1.7.4
-langchain==1.2.6
-langchain-core==0.0.203
-pypdf==3.20.1
-numpy==1.26.0
+streamlit
+openai
+PyPDF2
+python-docx
+scikit-learn
