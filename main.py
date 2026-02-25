@@ -14,6 +14,12 @@ hide_streamlit_style = """
 <style>
     #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
+    [data-testid="stSidebarNav"] {display: none;}
+    [data-testid="stSidebarNav"] ul {display: none;}
+    nav[data-testid="stSidebarNav"] {display: none;}
+    section[data-testid="stSidebarNav"] {display: none;}
+    div[data-testid="stSidebarNav"] {display: none;}
+    .stSidebarNav {display: none !important;}
 </style>
 """
 st.markdown(hide_streamlit_style, unsafe_allow_html=True)
